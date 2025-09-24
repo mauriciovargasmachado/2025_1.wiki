@@ -8,4 +8,4 @@ Aquí podrás encontrar todas las secciones para poder implementar en el proyect
 
 [Arquitectura](./Arquitectura)
 
-[Documentación](./Documentación)
+[Documentación](./Documentacion)
